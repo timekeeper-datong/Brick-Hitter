@@ -1,0 +1,60 @@
+# IDEs 和编辑器
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln
+
+# 构建产物
+BrickGame/build/
+x64/
+Debug/
+Release/
+*.o
+*.a
+*.so
+*.dll
+*.exe
+
+# 大文件（纹理、视频、音频等）
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.flac
+*.psd
+*.tga
+*.tif
+*.tiff
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 敏感信息（密钥、密码、API密钥等）
+*.key
+*.pem
+*.pfx
+*.p12
+secrets.txt
+.env
+.env.local
+config/secrets.json
+credentials.json
+
+# CMake 构建文件
+CMakeFiles/
+cmake_install.cmake
+Makefile
+CMakeCache.txt
+*.cmake
+
+# 其他临时文件
+*.log
+*.tmp
+*~
+.swp
+.swo
